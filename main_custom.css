@@ -711,6 +711,7 @@ input:checked + .sliderSml:before {
 
 #chatInputHolder {
     background-color: #00000057;
+    width: 380px;
 }
 
 #chatInput::placeholder {
