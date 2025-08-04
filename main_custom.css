@@ -1,0 +1,1046 @@
+/*rex CSS - Edit by Omi (discord: showmyth)(discord: retiiicent)*/
+
+:root {
+    --div-grey: #00000000;
+    --div-black: rgba(0, 0, 0, 0.384);
+    --accent1: rgb(189, 216, 255);
+    --accent2: rgb(253 179 255);
+    --accent3: rgb(142 173 255);
+    --accent4: rgb(202 133 255);
+    --menu-bg-color: rgba(0,0,0,0.5);
+    --menu-bg-color-secondary: rgba(230, 230, 230, 1);
+    --ingame-bg-color: rgba(15, 15, 15, .2);
+    --text-transform: none;
+    --shadow: -1px -1px 0 rgba(0,0,0,.5), 1px -1px 0 rgba(0,0,0,.5), -1px 1px 0 rgba(0,0,0,.5), 1px 1px 0 rgba(0,0,0,.5);
+    --none: #ffffff00;
+    --text-color: #fff;
+}
+
+/* Menu Buttons */
+#menuBtnRanked,
+#menuBtnBrowser,
+#menuBtnJoin,
+#menuBtnHost,
+#inviteButton {
+    border: solid var(--accent1) 3px !important;
+    border-radius: 24px 8px;
+    background-color: #1d1c1ca1;
+}
+
+#menuBtnQuickMatch:hover,
+#menuBtnRanked:hover,
+#menuBtnHost:hover,
+#menuBtnBrowser:hover,
+#inviteButton:hover,
+#menuBtnJoin:hover {
+    border: solid var(--accent4) 3px !important;
+    border-radius: 24px 8px;
+    background-color: #1d1d1ddb;
+}
+
+#customizeButton {
+    border: solid var(--accent1) 3px !important;
+    border-radius: 8px 24px;
+    background-color: #1d1c1ca1;
+    display: inline-flex;
+    width: 380px;
+    text-align: center;
+    padding: 15px 15px 22px 15px;
+    font-size: 27px !important;
+    pointer-events: all;
+    line-height: 35px;
+    justify-content: center;
+    align-items: center;
+}
+
+#customizeButton:hover {
+    border: solid var(--accent4) 3px !important;
+    border-radius: 8px 24px;
+    background-color: #1d1d1ddb;
+}
+
+#customizeButton .material-icons {
+    display: none;
+}
+
+#menuItemContainer {
+    width: 150px;
+    background-color: var(--none);
+    z-index: 4;
+}
+
+.menuItem {
+    background-color: transparent;
+}
+
+#windowHeader {
+    border-left: 3px solid;
+    border-image: linear-gradient(var(--accent1), var(--accent2));
+    border-image-slice: 1;
+    display: block;
+    position: absolute;
+    width: calc(50% + 700px);
+    height: 100%;
+    right: 0;
+    background-color: #000000b3;
+    text-indent: 48px;
+    padding-top: 10px;
+    font-size: 48px;
+    color: var(--text-color);
+    z-index: 2;
+}
+
+#menuWindow.dark {
+    background-color: #00000000;
+    -webkit-box-shadow: none;
+    -moz-box-shadow: none;
+    box-shadow: 3px 2px 5px var(--accent3);
+}
+
+#menuWindow.dark div {
+    color: var(--accent1);
+}
+
+.material-icons-outlined {
+    background: linear-gradient(200deg, var(--accent1), var(--accent2));
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+#menuBtnQuickMatch,
+#gameNameHolder,
+#policeButton,
+#clientExit,
+.menuSocialB,
+#loadEditrBtn,
+#menuClassName,
+#menuClassSubtext,
+.button.small.buttonO img,
+#mapInfoHld,
+.menuItem .menuItemTitle,
+#mainLogo,
+#seasonLabel,
+#menuClassIcn {
+    display: none !important;
+}
+
+/* click to play */
+#instructions {
+    color: rgb(255 255 255 / 0%);
+    animation: grow .85s infinite alternate;
+    background-image: url(https://imgur.com/gallery/blank-transparent-png-Y1x2s41);
+    height: 385px;
+    width: 385px;
+}
+
+/* settings */
+.setHed {
+    border: 4px solid var(--accent3);
+    background-color: rgb(42 42 42);
+    font-size: 30px;
+}
+
+.setHed:hover {
+    background-color: rgb(50 50 50/ 100%);
+}
+
+.advancedSlider {
+    background: #8eadff !important;
+}
+
+.settingsBtn {
+    color: white !important;
+    background-color: var(--accent3) !important;
+}
+
+* {
+    outline: none;
+    font-family: 'GameFont';
+    color: #000000;
+}
+
+.sliderCent {
+    background-color: #222222bf;
+}
+
+.sliderCent:before {
+    background-color: var(--accent1);
+}
+
+.mailFrom {
+    color: var(--accent1);
+}
+
+.mailObj,
+.mailText {
+    color: #fff;
+}
+
+#mdSrch {
+    width: 970px;
+}
+
+.searchBtn {
+    background-color: #2196f300;
+    transition-duration: 0.25s;
+}
+
+.searchBtn:hover {
+    color: var(--accent1) !important;
+}
+
+.settingsHeader,
+.serverHeader {
+    background-color: #db161600;
+    position: static;
+}
+
+.settingTab {
+    grid-row: 1;
+    transition-duration: 0.25s;
+    border-width: 0 !important;
+    font-size: 20px;
+}
+
+.hostPresetBtn,
+.subPassChg,
+.hostToggle {
+    background-color: var(--accent3) !important;
+}
+
+.tabANew {
+    color: var(--accent2);
+}
+
+.settingTab:hover,
+.tabANew:hover {
+    color: var(--accent1);
+}
+
+.plusOrMinus {
+    background: -webkit-linear-gradient(45deg, var(--accent1), var(--accent2));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+#settSearch,
+.smlInput,
+.accountInput {
+    color: var(--accent1);
+    background-color: #ffffff !important;
+    border-bottom: 4px solid;
+    border-radius: 0 !important;
+}
+
+.inputGrey,
+.inputGrey2 {
+    background-color: #fff !important;
+}
+
+.slidecontainer {
+    position: relative;
+    width: 300px;
+}
+
+.sliderM {
+    height: 3px;
+    background-color: var(--accent2);
+}
+
+.sliderM::-webkit-slider-thumb {
+    width: 15px;
+    height: 20px;
+    border-radius: 50%;
+    background-color: var(--accent3);
+}
+
+.sliderVal {
+    color: #ffffff;
+    background-color: #191919ba;
+}
+
+.switch {
+    width: 48px;
+    height: 48px;
+    margin-bottom: 0px;
+    margin-top: 0px;
+}
+
+.slider {
+    background-color: transparent;
+}
+
+input:checked + .slider {
+    background-color: transparent;
+}
+
+input:checked + .slider::before {
+    background-color: transparent;
+    transform: unset;
+    content: "ON";
+    color: var(--accent1);
+}
+
+.slider::before {
+    background-color: #ffffff00;
+    transform: unset;
+    left: -8px;
+    bottom: 0px;
+    line-height: 48px;
+    height: 48px;
+    width: 48px;
+    color: #929292;
+    content: "OFF";
+    font-size: 20px;
+    top: -2.5px;
+    transition-duration: 0.25s;
+    text-align: center;
+}
+
+/* Challenges */
+.chalCard {
+    background-color: #1a1a1a6e;
+}
+
+.chalXPBarC {
+    background: linear-gradient(45deg, var(--accent1), var(--accent2));
+}
+
+/* xpBar profile */
+.xpBar {
+    margin-bottom: 20px;
+    width: 100%;
+}
+
+.xpBarB {
+    background: linear-gradient(45deg, var(--accent1), var(--accent2));
+}
+
+/* HeaderBar TopLeft */
+.headerBarLeft {
+    left: 40;
+    padding: 10;
+    height: 70px;
+    width: 4000px;
+    display: flex;
+    justify-content: left;
+    background-color: #000000d6;
+    border-bottom: 2px solid var(--accent1);
+}
+
+.button.lgn {
+    background-color: transparent !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+}
+
+.verticalSeparator {
+    height: 4px !important;
+    background-color: var(--accent1);
+}
+
+.verticalSeparator:nth-child(2) {
+    display: none;
+}
+
+#mLevelCont {
+    position: relative;
+    left: 0px !important;
+    margin-left: 16px;
+    height: unset;
+    line-height: inherit;
+    padding: 2px 8px;
+    background: -webkit-linear-gradient(45deg, var(--accent1), var(--accent2));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    z-index: 2;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.progressBar {
+    margin-top: 0;
+    height: 6px;
+    padding: 0;
+}
+
+.progressBarInner {
+    background-image: linear-gradient(45deg, var(--accent3), var(--accent4));
+}
+
+#menuUsernameContainer {
+    width: 250px;
+    justify-content: center;
+}
+
+#editorBtnM,
+#mailCount,
+.krSocial,
+.imageButton,
+.headerBarRight .verticalSeparator {
+    display: none !important;
+}
+
+/* Match info */
+#matchInfo,
+#matchInfoHolder {
+    visibility: hidden;
+}
+
+#matchInfo::after {
+    visibility: visible;
+    position: fixed;
+    top: 6rem;
+    color: rgb(189, 216, 255);
+    content: "daemon.";
+    padding-left: 8px;
+}
+
+/* Spectate Button */
+#uiBase.onMenu #spectButton {
+    display: flex;
+    align-items: flex-end;
+    position: fixed;
+    top: 2px;
+    right: 20px;
+    transform: none;
+    width: 200px;
+    left: unset;
+    transition: transform 0.1s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.18s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+#uiBase.onMenu #spectButton:hover {
+    transform: scale(1.05);
+}
+
+#spectButton [style] {
+    display: none;
+}
+
+#spectButton .switchsml {
+    visibility: hidden;
+}
+
+#spectButton .sliderSml:before {
+    position: absolute;
+    content: "Spectate";
+    color: #ffffff9c;
+    height: 13px;
+    width: 13px;
+    left: 5px;
+    bottom: 0;
+    background-color: #fff0;
+    -webkit-transition: .2s;
+    transition: .2s;
+    visibility: visible;
+    font-size: 30px;
+}
+
+input:checked + .sliderSml:before {
+    transform: none;
+    color: var(--accent1) !important;
+}
+
+/* profile picture */
+#bottomLeftClassImg,
+#menuMiniProfilePic,
+#profilePicM {
+    content: url(https://cdn.discordapp.com/attachments/906037114813181962/1393910315850404001/image.png?ex=6874e3a4&is=68739224&hm=01f60d47392f4687273db3b96b5f5583ecf617b3e0517745f7ed852e3a64cd67&);
+}
+
+#bottomLeftClassImg {
+    border-radius: 8px !important;
+}
+
+/* loadout */
+.loadoutBtn {
+    font-size: 20px;
+    line-height: 40px;
+    background-color: transparent;
+}
+
+/* Class Picker Card */
+.classCard {
+    text-shadow: none;
+    background-color: #3f3f3fbd;
+    box-shadow: 0 0 0.5rem var(--accent3);
+}
+
+.skinCard {
+    background-color: rgb(107 107 107 / 0%);
+    border-radius: 25px 5px;
+}
+
+.classHP {
+    position: absolute;
+    color: var(--accent3) !important;
+}
+
+.classLvl {
+    color: var(--accent2) !important;
+}
+
+.classXPBar {
+    height: 4px;
+}
+
+.clsXPBarC {
+    margin: 0;
+    height: 4px;
+    background-image: linear-gradient(45deg, var(--accent1), var(--accent2));
+}
+
+#classPreviewCanvas,
+#bubbleContainer {
+    display: none !important;
+}
+
+/* Servers */
+.slide {
+    border-color: transparent;
+}
+
+.menuSelectorHeader {
+    width: calc(100% - 127px);
+    font-size: 40px;
+}
+
+.quickJoin {
+    font-size: 20px;
+    background-color: #424141;
+    border-color: var(--accent1);
+}
+
+#serverSearch {
+    color: var(--accent1);
+    background-color: #ffffff !important;
+    border-bottom: 4px solid;
+    border-radius: 0 !important;
+}
+
+/* match vote */
+.matchVote {
+    margin-bottom: 10px;
+    height: 100px;
+    width: 200px;
+    border: 2px solid var(--accent1);
+    margin-left: 10px;
+    margin-right: 10px;
+    border-radius: 5px 30px;
+}
+
+.matchVoteMap {
+    color: var(--accent1);
+}
+
+.matchVoteMode {
+    color: #fff;
+}
+
+/* WEAPON */
+.weapItem {
+    color: #fff;
+    border-radius: 4px;
+    background-color: transparent;
+}
+
+.weapItemInner {
+    color: rgba(255, 255, 255, .7);
+    margin: 0px;
+    padding: 0px 0px;
+    display: inline-block;
+    background-color: transparent;
+}
+
+.weapSkin {
+    background-color: rgb(20 20 20 / 0%);
+    color: #ffffffcf;
+    display: none;
+}
+
+.weapStreakInner {
+    color: rgb(255 255 255);
+    background-color: transparent;
+}
+
+.killStreakItem {
+    background-color: rgb(20 20 20 / 0%);
+}
+
+#weapHolder {
+    position: absolute;
+    z-index: 1;
+    right: 15px;
+    bottom: 70px;
+    row-gap: 1px;
+}
+
+.weapStreakHolder,
+.weapKey,
+.weapSkin {
+    display: none !important;
+}
+
+/* BottomLeft ingame */
+#bottomLeftTeamName {
+    overflow: visible;
+}
+
+#bottomLeftPlayer {
+    grid-template-areas: "profile healthval team" "profile healthbar healthbar";
+    grid-template-columns: auto max-content 200px;
+    column-gap: 8px;
+    background-color: #00000000;
+    border-radius: 8px;
+}
+
+#bottomLeftPlayerRight {
+    grid-area: healthval;
+    grid-template-columns: 20px auto;
+    justify-content: flex-start;
+    column-gap: 15px;
+    align-content: unset;
+    direction: rtl;
+}
+
+#bottomLeftPlayerLeft {
+    grid-area: profile;
+    height: 100px;
+    width: 100px;
+}
+
+#bottomLeftPlayerLeft,
+#bottomLeftPlayerRight {
+    background-color: #ff000000;
+}
+
+#bottomLeftClassImg {
+    border-radius: 4px;
+}
+
+#bottomLeftPlayerMid {
+    display: contents;
+    grid-area: healthbar;
+}
+
+#bottomLeftTeamHolder {
+    display: contents;
+}
+
+#bottomLeftChallIcon {
+    width: 22.5px;
+    height: 22.5px;
+}
+
+#bottomLeftTeamName,
+#bottomLeftTeamType,
+#bottomLeftTeamHolder,
+#igXPBar,
+#bottomLeftChallIcon {
+    display: none !important;
+}
+
+/* Ammo */
+#ammoHolder {
+    background-color: rgb(20 20 20 / 0%);
+}
+
+#ammoMax {
+    color: rgb(255 255 255);
+}
+
+#ammoIcon {
+    display: none !important;
+}
+
+#ammoVal {
+    text-shadow: none;
+}
+
+#ammoVal:after {
+    content: " ";
+}
+
+/* Icons */
+.statIcon {
+    font-size: 24px;
+    padding-left: 3px;
+    padding-right: 5px;
+}
+
+.statIcon .material-icons {
+    vertical-align: bottom;
+    line-height: 1;
+    font-size: 42px !important;
+}
+
+#killsIcon,
+#deathsIcon,
+#streakIcon,
+#kdIcon {
+    width: 36px;
+    height: 36px;
+}
+
+/* chat */
+#chatList {
+    background-color: transparent;
+}
+
+#chatList::-webkit-scrollbar {
+    display: none;
+}
+
+#chatInput {
+    background-color: transparent;
+    border: none;
+}
+
+#chatInputHolder {
+    background-color: #00000057;
+}
+
+#chatInput::placeholder {
+    color: #00000000;
+}
+
+#chatInputHolder::before {
+    content: "say slurs";
+    position: absolute;
+    color: #ffffffbd;
+    bottom: 14px;
+    left: 15px;
+    pointer-events: none;
+    font-size: 15px;
+}
+
+#chatHolder:focus-within #chatInputHolder::before {
+    opacity: 0;
+}
+
+#voiceDisplay {
+    display: none !important;
+}
+
+/* In game timer */
+#timerInner.topLeftOld {
+    padding: 5px 10px;
+    background: var(var(--div-black));
+}
+
+#timerIcon {
+    display: none !important;
+}
+
+/* health */
+#bottomLeftHealthBar {
+    grid-area: healthbar;
+    column-gap: 4px;
+    bottom: 10px;
+    padding: unset;
+    margin-left: -5px;
+    background-color: transparent;
+    border-radius: 4px;
+}
+
+#bottomLeftHealth {
+    padding-right: 30px;
+    padding-top: 20px;
+}
+
+#bottomLeftHealth::before {
+    visibility: visible;
+    padding-top: 20px;
+    position: fixed;
+    font-size: 20px;
+    left: 80%;
+    bottom: -1.5px;
+    content: "Weaver";
+    white-space: nowrap;
+}
+
+.nHealthBarSeg {
+    height: 30px;
+    max-width: 40px;
+    margin-right: 0px;
+    border-radius: 8px;
+}
+
+.nHpBSeg {
+    height: 30px;
+    border-radius: 4px;
+    box-shadow: inset 0 -8px 0 0 rgb(108 124 255 / 26%);
+}
+
+#bottomLeftTeamName,
+#bottomLeftPlayerLeft,
+#bottomLeftPlayerRight {
+    border-radius: 4px;
+}
+
+/* reload */
+#reloadMsg {
+    color: #ffffff00;
+    border-color: #ffffff00;
+    background-color: #ffffff00;
+}
+
+#reloadMsg:before {
+    content: "Reload !!";
+    position: absolute;
+    color: var(--accent3);
+    pointer-events: none;
+    font-size: 25px;
+    background-color: #333333e6;
+    padding: 5px 25px 5px 25px;
+    border-radius: 24px 8px;
+}
+
+/* ping */
+#pingDisplay {
+    visibility: hidden;
+}
+
+#pingText:after {
+    content: " ms";
+    color: #fff !important;
+}
+
+#pingText {
+    visibility: visible;
+    color: var(--accent1) !important;
+    margin-left: 15px;
+}
+
+#networkLag {
+    visibility: hidden;
+    background-color: transparent;
+    position: absolute;
+    top: 110px;
+    left: 80px;
+    width: 320px;
+}
+
+/* comp */
+#compClassPHolder,
+#compBtnLst,
+.compTScrB {
+    background-color: rgb(0 0 0 / 85%);
+}
+
+#compTimBox {
+    color: rgba(255, 255, 255, 0.8);
+}
+
+#compTScrsB {
+    position: absolute;
+    width: 100%;
+    top: 133px;
+    text-align: center;
+    transform: scale(0.8);
+}
+
+#cmpDatBox {
+    border-radius: 6px;
+    border-left: 20px solid #a2b9ff;
+}
+
+.compClassPIcn {
+    width: 100%;
+    height: 100%;
+}
+
+.compClassPItm {
+    border: 4px solid var(--accent1);
+    border-radius: 11px 0px;
+    margin-left: 10px;
+    margin-right: 10px;
+    background-color: rgb(73 73 73 / 76%);
+}
+
+.compClassPCnt {
+    display: none;
+}
+
+.compPLstIcn {
+    width: 100px;
+    height: 100px;
+    border-radius: 5px 30px;
+    background-color: rgb(39 39 39 / 74%);
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+.compPLstSt {
+    color: var(--accent1);
+}
+
+.compPlLitL,
+.compPlLitR {
+    margin-top: 20px;
+}
+
+.cmpTmHed {
+    font-size: 52px;
+    color: var(--accent1);
+}
+
+.compSwpTmB {
+    text-align: center;
+    color: #313131;
+    padding: 20px;
+    padding-bottom: 12px;
+    border: 0px solid rgb(0 0 0 / 0%);
+    border-radius: 50px 2px;
+}
+
+.compSwpTmB:hover {
+    transform: scale(0.9);
+}
+
+.compSwpTmB:active {
+    transform: scale(0.85);
+}
+
+.compMenBtnS {
+    margin-left: 15px;
+    margin-right: 15px;
+    padding: 10px;
+    border-radius: 20px 0px;
+    border: 0px solid var(--accent1);
+}
+
+.compPlWepsL {
+    text-align: right;
+    float: left;
+    width: 300px;
+    height: 85px;
+    margin-left: -315px;
+}
+
+.compPlWepsR {
+    text-align: right;
+    float: right;
+    width: 300px;
+    height: 85px;
+    margin-right: -315px;
+    -webkit-transform: scaleX(-1);
+    transform: scaleX(-1);
+}
+
+.compPlWpIcn {
+    background-color: rgb(23 23 23);
+    padding-left: 10px;
+    padding-right: 25px;
+    border: 3px solid var(--accent2);
+    border-radius: 0px 30px;
+    margin-top: 4px;
+}
+
+#cmpPartnerImg,
+#cmpLeavInfo,
+#cmpDatBox,
+#cmpStatBox .material-icons,
+#cmpStatBox .material-icons + span {
+    display: none !important;
+}
+
+/* rounds */
+#roundsDisplay {
+    border-radius: 5px;
+    background-color: #000000cc;
+}
+
+#roundsVal {
+    color: #ffffff;
+    font-size: 30px;
+    top: 200px;
+}
+
+#roundSub {
+    font-size: 19px;
+    color: #ab9eff;
+}
+
+.roundScrV {
+    vertical-align: top;
+    background: rgb(58 58 58 / 68%);
+    display: inline-block;
+    font-size: 42px;
+    padding-left: 30px;
+    padding-right: 30px;
+    height: 96px;
+    line-height: 96px;
+    color: #ffffff;
+    border-bottom: 6px solid white;
+}
+
+/* Team Scores */
+.tScoreF,
+.tScoreC,
+.teamTotalN0 {
+    vertical-align: sub;
+    font-size: 30px !important;
+    color: var(--accent1);
+    padding-left: 5px;
+    padding-right: 5px;
+}
+
+.tScoreF.you,
+.tScoreC.you,
+.teamTotalN1 {
+    color: var(--accent4);
+}
+
+/* transparent */
+#leaderContainer,
+.greyInner,
+.greyInlineInnerMid,
+.centerLeaderContainerInner {
+    background-color: transparent;
+}
+
+/* Streams */
+#loadingStreams,
+.streamPartner,
+#streamContainer,
+.streamItem,
+.streamName,
+.strmCat,
+.strmPartner,
+.twitch,
+.strmIcn,
+.strmViews,
+.strmLink,
+::-webkit-scrollbar,
+.streams-overlay {
+    display: none !important;
+}
+
+/* Ads */
+#homeStoreAd,
+#rankedSoonTm,
+#newsHolder,
+#onetrust-consent-sdk,
+#aHolder,
+#aMerger,
+.endAHolder,
+#topRightAdHolder,
+.setSugBox2 {
+    display: none !important;
+}
+
+/* Miscellaneous */
+.greyInlineInner,
+#PC7WaterMark2,
+.terms,
+#termsInfo,
+iframe#bigMFeatVid,
+.itemOwn,
+.itemSea,
+#youNewDiv,
+#tlInfHold,
+.settingsBtn[onclick="openOneTrust()"] {
+    display: none !important;
+}
