@@ -22,9 +22,9 @@
 #menuBtnJoin,
 #menuBtnHost,
 #inviteButton {
-    border: solid var(--accent1) 3px !important;
-    border-radius: 24px 8px;
-    background-color: #1d1c1ca1;
+    border: none !important;
+    border-radius:4px;
+    background-color: #1a1a1af5;
 }
 
 #menuBtnQuickMatch:hover,
@@ -33,15 +33,15 @@
 #menuBtnBrowser:hover,
 #inviteButton:hover,
 #menuBtnJoin:hover {
-    border: solid var(--accent4) 3px !important;
-    border-radius: 24px 8px;
-    background-color: #1d1d1ddb;
+    border: none !important;
+    border-radius: 4px;
+    background-color: #232323de;
 }
 
 #customizeButton {
-    border: solid var(--accent1) 3px !important;
-    border-radius: 8px 24px;
-    background-color: #1d1c1ca1;
+    border: none !important;
+    border-radius: 4px;
+    background-color: #1a1a1af5;
     display: inline-flex;
     width: 380px;
     text-align: center;
@@ -54,9 +54,10 @@
 }
 
 #customizeButton:hover {
-    border: solid var(--accent4) 3px !important;
-    border-radius: 8px 24px;
-    background-color: #1d1d1ddb;
+    border: none !important;
+    border-radius: 4px;
+    background-color: #232323de;
+
 }
 
 #customizeButton .material-icons {
@@ -64,17 +65,18 @@
 }
 
 #menuItemContainer {
-    width: 150px;
-    background-color: var(--none);
-    z-index: 4;
+    width: 140px;
+    background-color: transparent;
+    z-index: 5;
+   
 }
 
 .menuItem {
-    background-color: transparent;
+    background-color: #14141400;
 }
 
 #windowHeader {
-    border-left: 3px solid;
+    border-left: 4px solid;
     border-image: linear-gradient(var(--accent1), var(--accent2));
     border-image-slice: 1;
     display: block;
@@ -102,10 +104,10 @@
 }
 
 .material-icons-outlined {
-    background: linear-gradient(200deg, var(--accent1), var(--accent2));
+    background: linear-gradient(50deg, #fff, #000000);
     -webkit-background-clip: text;
     background-clip: text;
-    -webkit-text-fill-color: transparent;
+    -webkit-text-fill-color: #00000000;
 }
 
 #menuBtnQuickMatch,
@@ -182,7 +184,7 @@
 }
 
 .searchBtn {
-    background-color: #2196f300;
+    background-color: #ffffff00;
     transition-duration: 0.25s;
 }
 
@@ -192,7 +194,7 @@
 
 .settingsHeader,
 .serverHeader {
-    background-color: #db161600;
+    background-color: #ffffff00;
     position: static;
 }
 
@@ -249,15 +251,15 @@
 }
 
 .sliderM::-webkit-slider-thumb {
-    width: 15px;
-    height: 20px;
+    width: 25px;
+    height: 25px;
     border-radius: 50%;
     background-color: var(--accent3);
 }
 
 .sliderVal {
     color: #ffffff;
-    background-color: #191919ba;
+    background-color: #000000;
 }
 
 .switch {
@@ -392,8 +394,8 @@ input:checked + .slider::before {
     visibility: visible;
     position: fixed;
     top: 6rem;
-    color: rgb(189, 216, 255);
-    content: "daemon.";
+    color: rgb(207 152 255);
+    content: " 魔 人";
     padding-left: 8px;
 }
 
@@ -446,7 +448,9 @@ input:checked + .sliderSml:before {
 #bottomLeftClassImg,
 #menuMiniProfilePic,
 #profilePicM {
-    content: url(https://cdn.discordapp.com/attachments/906037114813181962/1393910315850404001/image.png?ex=6874e3a4&is=68739224&hm=01f60d47392f4687273db3b96b5f5583ecf617b3e0517745f7ed852e3a64cd67&);
+    /*content: url(https://cdn.discordapp.com/attachments/906037114813181962/1393910315850404001/image.png?ex=6874e3a4&is=68739224&hm=01f60d47392f4687273db3b96b5f5583ecf617b3e0517745f7ed852e3a64cd67&);
+    centipede*/
+    content: url(https://media.discordapp.net/attachments/906037114813181962/1401719642547945532/unnamed_1.jpg?ex=68914ca5&is=688ffb25&hm=0741dce07c2c80a90121402b29741d15d4026a430260644f26edb9f96e6db62f&=&format=webp&width=640&height=640)
 }
 
 #bottomLeftClassImg {
@@ -491,7 +495,13 @@ input:checked + .sliderSml:before {
     background-image: linear-gradient(45deg, var(--accent1), var(--accent2));
 }
 
-#classPreviewCanvas,
+#classPreviewCanvas {
+	transition: opacity 0.2s ease-in;
+	margin-bottom: 600px;
+	margin-right: -190px;
+	opacity: 0;
+}
+
 #bubbleContainer {
     display: none !important;
 }
@@ -508,13 +518,15 @@ input:checked + .sliderSml:before {
 
 .quickJoin {
     font-size: 20px;
-    background-color: #424141;
-    border-color: var(--accent1);
+    background-color: #101010;
+    border:none !important;
+    padding-left:15px;
+    padding-right:10px;
 }
 
 #serverSearch {
-    color: var(--accent1);
-    background-color: #ffffff !important;
+    color: var(--accent3);
+    background-color: #aaaaaa8c !important;
     border-bottom: 4px solid;
     border-radius: 0 !important;
 }
@@ -647,7 +659,7 @@ input:checked + .sliderSml:before {
 }
 
 #ammoMax {
-    color: rgb(255 255 255);
+    display:none;
 }
 
 #ammoIcon {
@@ -685,7 +697,7 @@ input:checked + .sliderSml:before {
 
 /* chat */
 #chatList {
-    background-color: transparent;
+    background-color: #00000000;
 }
 
 #chatList::-webkit-scrollbar {
@@ -706,7 +718,7 @@ input:checked + .sliderSml:before {
 }
 
 #chatInputHolder::before {
-    content: "say slurs";
+    content: "type slurs";
     position: absolute;
     color: #ffffffbd;
     bottom: 14px;
@@ -756,21 +768,21 @@ input:checked + .sliderSml:before {
     font-size: 20px;
     left: 80%;
     bottom: -1.5px;
-    content: "Weaver";
+    content: "";
     white-space: nowrap;
 }
 
 .nHealthBarSeg {
     height: 30px;
-    max-width: 40px;
+    max-width: 35px;
     margin-right: 0px;
-    border-radius: 8px;
+    border-radius: 4px;
 }
 
 .nHpBSeg {
     height: 30px;
-    border-radius: 4px;
-    box-shadow: inset 0 -8px 0 0 rgb(108 124 255 / 26%);
+    border-radius: 3px;
+    box-shadow: inset 0 -10px 0 rgb(0 0 0 / 4%);
 }
 
 #bottomLeftTeamName,
@@ -787,30 +799,31 @@ input:checked + .sliderSml:before {
 }
 
 #reloadMsg:before {
-    content: "Reload !!";
+    content: "Reload !";
     position: absolute;
     color: var(--accent3);
     pointer-events: none;
     font-size: 25px;
     background-color: #333333e6;
     padding: 5px 25px 5px 25px;
-    border-radius: 24px 8px;
+    border-radius: 8px;
 }
 
 /* ping */
-#pingDisplay {
+#pingDisplay,
+#fpsDisplay{
     visibility: hidden;
 }
 
 #pingText:after {
-    content: " ms";
+    content: " ms ";
     color: #fff !important;
 }
 
 #pingText {
     visibility: visible;
-    color: var(--accent1) !important;
     margin-left: 15px;
+    top:100px;
 }
 
 #networkLag {
